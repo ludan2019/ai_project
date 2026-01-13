@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: ai
+  ai:
+    deepseek:
+      base-url: https://api.deepseek.com
+      api-key: sk-e1a41876f7de452c8e9d8df7aaa289da
+      chat:
+        options:
+          model: deepseek-chat
+
+logging:
+  level:
+    root: INFO
+    org.springframework.ai: DEBUG
+    org.springframework.ai.chat.client: DEBUG
+    org.springframework.ai.chat.client.advisor: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
